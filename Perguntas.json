@@ -1,0 +1,2598 @@
+[
+  {
+    "palavra": "ULTRAPASSAGEM",
+    "pergunta": "Manobra de passar à frente de outro veículo no mesmo sentido",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "CONVERSÃO",
+    "pergunta": "Movimento de mudar a direção do veículo à direita ou à esquerda",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "BALIZA",
+    "pergunta": "Manobra de estacionar o veículo entre dois obstáculos ou vagas",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "PREFERENCIAL",
+    "pergunta": "Via cujos veículos têm prioridade de passagem nos cruzamentos",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "SINALIZAR",
+    "pergunta": "Indicar previamente aos demais condutores a intenção de manobra",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "DISTÂNCIA",
+    "pergunta": "Espaço de seguimento mantido para evitar colisões traseiras",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "VELOCIDADE",
+    "pergunta": "Rapidez de deslocamento do veículo medida em quilômetros por hora",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "PRIORIDADE",
+    "pergunta": "Direito de passagem garantido por lei a determinados usuários ou veículos",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "INTERSEÇÃO",
+    "pergunta": "Todo cruzamento em nível, entroncamento ou bifurcação de vias",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "BIFURCAÇÃO",
+    "pergunta": "Ponto onde uma via se divide em dois ramos",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CIRCULAÇÃO",
+    "pergunta": "Movimentação de pessoas, animais e veículos pelas vias terrestres",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "TRÁFEGO",
+    "pergunta": "Fluxo de veículos que transitam por uma via ou rede viária",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "MANOBRA",
+    "pergunta": "Movimento executado pelo condutor para alterar a posição do veículo",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "ESTACIONAR",
+    "pergunta": "Imobilizar o veículo por tempo superior ao embarque ou desembarque",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "PARADA",
+    "pergunta": "Imobilização do veículo pelo tempo estritamente necessário ao embarque",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "CIDADANIA",
+    "pergunta": "Exercício consciente de direitos e deveres no convívio do trânsito",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "EDUCAÇÃO",
+    "pergunta": "Processo de formação e conscientização para um trânsito seguro",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "ESCOLAR",
+    "pergunta": "Modalidade de transporte destinada ao deslocamento seguro de estudantes",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PRUDÊNCIA",
+    "pergunta": "Cautela adotada pelo condutor para prevenir riscos e acidentes",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "PERÍCIA",
+    "pergunta": "Habilidade técnica e domínio prático na condução de veículos",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "ATENÇÃO",
+    "pergunta": "Estado de alerta contínuo indispensável à direção defensiva",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "RESPEITO",
+    "pergunta": "Consideração às normas de trânsito e à vida dos demais usuários",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CORTESIA",
+    "pergunta": "Atitude colaborativa que favorece a harmonia e fluidez no trânsito",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "PREVENÇÃO",
+    "pergunta": "Conjunto de medidas antecipadas para evitar acidentes viários",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "TRAJETO",
+    "pergunta": "Caminho ou percurso seguido por um veículo entre dois pontos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "SONORIZAÇÃO",
+    "pergunta": "Uso de equipamento de som em volume que pode gerar infração",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "CONSCIÊNCIA",
+    "pergunta": "Percepção responsável sobre os impactos das ações ao dirigir",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CONVIVÊNCIA",
+    "pergunta": "Compartilhamento seguro e pacífico do espaço viário entre todos",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "FLUXO",
+    "pergunta": "Deslocamento contínuo de veículos e pedestres ao longo da via",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "IMPRUDÊNCIA",
+    "pergunta": "Ato de agir sem cautela ou desrespeitar regras de segurança viária",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "NEGLIGÊNCIA",
+    "pergunta": "Falta de cuidado ou omissão na manutenção e condução segura",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "IMPERÍCIA",
+    "pergunta": "Falta de habilidade técnica necessária para conduzir com segurança",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "VEÍCULO",
+    "pergunta": "Meio de transporte terrestre utilizado para deslocar pessoas ou cargas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MOTOR",
+    "pergunta": "Conjunto que transforma a energia do combustível em movimento mecânico",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PISTÃO",
+    "pergunta": "Peça móvel que se desloca dentro do cilindro do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CILINDRO",
+    "pergunta": "Câmara do motor onde o pistão se movimenta",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BIELA",
+    "pergunta": "Peça que liga o pistão ao virabrequim",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VIRABREQUIM",
+    "pergunta": "Eixo que transforma o movimento dos pistões em rotação",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VÁLVULA",
+    "pergunta": "Componente que controla a passagem de gases ou fluidos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VELA",
+    "pergunta": "Peça que produz a centelha em motores a gasolina",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "INJETOR",
+    "pergunta": "Componente que pulveriza combustível no motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CARBURADOR",
+    "pergunta": "Dispositivo mecânico que mistura ar e combustível em motores antigos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RADIADOR",
+    "pergunta": "Componente que dissipa o calor do líquido de arrefecimento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VENTOINHA",
+    "pergunta": "Ventilador que auxilia o resfriamento do radiador",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALTERNADOR",
+    "pergunta": "Componente que gera energia elétrica com o motor funcionando",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BATERIA",
+    "pergunta": "Dispositivo que armazena energia elétrica para o veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FUSÍVEL",
+    "pergunta": "Elemento que protege circuitos contra excesso de corrente",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FAROL",
+    "pergunta": "Dispositivo dianteiro de iluminação da via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LANTERNA",
+    "pergunta": "Luz externa usada para sinalização do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PISCA",
+    "pergunta": "Luz indicadora de mudança de direção",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BUZINA",
+    "pergunta": "Dispositivo sonoro de advertência",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EMBREAGEM",
+    "pergunta": "Sistema que conecta e desconecta motor e transmissão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CÂMBIO",
+    "pergunta": "Mecanismo que seleciona as relações de marcha",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ENGRENAGEM",
+    "pergunta": "Peça dentada que transmite movimento entre eixos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DIFERENCIAL",
+    "pergunta": "Mecanismo que permite velocidades diferentes entre rodas motrizes",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CARDAN",
+    "pergunta": "Eixo articulado que transmite torque do câmbio ao diferencial traseiro",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AMORTECEDOR",
+    "pergunta": "Componente que controla oscilações da suspensão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SUSPENSÃO",
+    "pergunta": "Conjunto que liga rodas à estrutura e absorve irregularidades",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "FREIO",
+    "pergunta": "Sistema usado para reduzir velocidade ou parar o veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PASTILHA",
+    "pergunta": "Peça de atrito usada em freios a disco",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DISCO",
+    "pergunta": "Peça giratória pressionada pelas pastilhas do freio",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TAMBOR",
+    "pergunta": "Componente cilíndrico usado em freios de tambor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SAPATA",
+    "pergunta": "Peça de atrito que atua dentro do tambor de freio",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PINÇA",
+    "pergunta": "Componente que pressiona pastilhas contra o disco",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PEDAL",
+    "pergunta": "Comando acionado com o pé pelo condutor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VOLANTE",
+    "pergunta": "Comando circular usado para direcionar as rodas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DIREÇÃO",
+    "pergunta": "Sistema que orienta a trajetória do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CREMALHEIRA",
+    "pergunta": "Barra dentada do sistema de direção que converte rotação em movimento lateral",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PNEU",
+    "pergunta": "Componente de borracha que faz contato com o pavimento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CÂMARA",
+    "pergunta": "Tubo interno inflável usado para reter ar em alguns tipos de pneus",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RODA",
+    "pergunta": "Conjunto circular que sustenta o pneu e gira no eixo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ARO",
+    "pergunta": "Parte rígida da roda onde o pneu é montado",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CALOTA",
+    "pergunta": "Cobertura decorativa ou protetora da roda",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ROLAMENTO",
+    "pergunta": "Componente que reduz o atrito entre peças móveis",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CORREIA",
+    "pergunta": "Elemento flexível que transmite movimento entre polias",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "POLIA",
+    "pergunta": "Roda sulcada usada com correia",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FILTRO",
+    "pergunta": "Componente que retém impurezas de um fluido ou do ar",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ESCAPAMENTO",
+    "pergunta": "Sistema que conduz gases queimados para fora do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SILENCIOSO",
+    "pergunta": "Componente do escapamento que reduz ruído",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TANQUE",
+    "pergunta": "Reservatório de combustível do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MANGUEIRA",
+    "pergunta": "Tubo flexível que conduz fluidos ou ar entre componentes do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BOMBA",
+    "pergunta": "Dispositivo mecânico ou elétrico que impulsiona combustível, água ou óleo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COXIM",
+    "pergunta": "Peça de borracha e metal que absorve vibrações do motor e câmbio",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BUCHA",
+    "pergunta": "Elemento elástico que reduz atrito e folgas nas articulações da suspensão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MOLA",
+    "pergunta": "Componente elástico da suspensão que absorve impactos das irregularidades",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EIXO",
+    "pergunta": "Barra estrutural ou giratória na qual as rodas são montadas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CHASSI",
+    "pergunta": "Estrutura metálica principal que sustenta os sistemas e a carroceria do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CARROCERIA",
+    "pergunta": "Estrutura externa do veículo que abriga passageiros ou carga",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PARACHOQUE",
+    "pergunta": "Elemento frontal ou traseiro projetado para absorver impactos leves",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PARALAMA",
+    "pergunta": "Cobertura sobre as rodas que evita o lançamento de água e detritos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CAPÔ",
+    "pergunta": "Tampa articulada que cobre e protege o compartimento do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PORTAMALAS",
+    "pergunta": "Compartimento fechado do veículo destinado ao transporte de bagagens",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PARABRISA",
+    "pergunta": "Vidro dianteiro que protege os ocupantes do vento",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "RETROVISOR",
+    "pergunta": "Espelho que permite observar o tráfego atrás do veículo",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "LIMPADOR",
+    "pergunta": "Dispositivo que remove água do para-brisa",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "DESEMBAÇADOR",
+    "pergunta": "Sistema elétrico ou de ventilação que remove a umidade dos vidros",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRIÂNGULO",
+    "pergunta": "Dispositivo refletivo de advertência em situações de emergência",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "MACACO",
+    "pergunta": "Ferramenta usada para elevar parte do veículo",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CHAVE",
+    "pergunta": "Ferramenta usada para apertar parafusos de roda ou acionar a ignição",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ESTEPE",
+    "pergunta": "Roda sobressalente usada em substituição emergencial",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "EXTINTOR",
+    "pergunta": "Equipamento destinado ao combate inicial de incêndios",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "COLETE",
+    "pergunta": "Vestimenta de alta visibilidade, frequentemente refletiva, usada para aumentar a segurança do usuário na via",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CAPACETE",
+    "pergunta": "Equipamento de proteção da cabeça do motociclista",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CINTO",
+    "pergunta": "Equipamento que mantém o ocupante preso ao banco",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "AIRBAG",
+    "pergunta": "Bolsa inflável que ajuda a proteger ocupantes em colisões",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CADEIRINHA",
+    "pergunta": "Dispositivo de retenção infantil instalado no veículo",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "VISEIRA",
+    "pergunta": "Proteção frontal transparente acoplada ao capacete do motociclista",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LUVA",
+    "pergunta": "Proteção para as mãos usada por motociclistas, ciclistas ou operadores para aderência e defesa contra impactos",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "BOTINA",
+    "pergunta": "Calçado fechado e resistente que protege os pés contra impactos, torções ou atrito na condução e no trabalho",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "REFLETIVO",
+    "pergunta": "Material ou faixa que devolve a luz incidente para tornar pessoas, veículos ou objetos mais visíveis à noite",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "SEMÁFORO",
+    "pergunta": "Sinal luminoso que organiza a passagem de veículos e pedestres",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "PLACA",
+    "pergunta": "Sinal vertical instalado ao lado ou sobre a via",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "FAIXA",
+    "pergunta": "Marca longitudinal ou transversal pintada no pavimento",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "SINAL",
+    "pergunta": "Indicação visual, sonora, luminosa ou gestual usada para orientar e organizar o trânsito",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ACOSTAMENTO",
+    "pergunta": "Parte lateral da via destinada a emergências e circulação autorizada",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CALÇADA",
+    "pergunta": "Parte da via normalmente reservada aos pedestres",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CANTEIRO",
+    "pergunta": "Área que separa pistas ou organiza os fluxos",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CICLOVIA",
+    "pergunta": "Espaço segregado destinado à circulação de bicicletas",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CICLOFAIXA",
+    "pergunta": "Parte da pista delimitada para circulação de bicicletas",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ROTATÓRIA",
+    "pergunta": "Interseção circular em que o tráfego contorna uma ilha central",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CRUZAMENTO",
+    "pergunta": "Local onde duas ou mais vias se encontram",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ENTRONCAMENTO",
+    "pergunta": "Ponto em que uma via encontra ou se liga a outra, sem atravessá-la diretamente",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "RETORNO",
+    "pergunta": "Trecho ou manobra que permite ao veículo inverter o sentido de deslocamento na via",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "VIADUTO",
+    "pergunta": "Obra elevada que permite transpor outra via ou obstáculo",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "PASSARELA",
+    "pergunta": "Estrutura destinada à travessia de pedestres",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "TÚNEL",
+    "pergunta": "Passagem subterrânea ou escavada para veículos",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "PONTE",
+    "pergunta": "Obra que permite atravessar rio, vale ou outra via",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "RODOVIA",
+    "pergunta": "Via destinada ao tráfego de veículos entre localidades",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ESTRADA",
+    "pergunta": "Via de circulação que pode não ser pavimentada",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "AVENIDA",
+    "pergunta": "Via urbana geralmente larga e de maior capacidade",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "RUA",
+    "pergunta": "Via urbana destinada à circulação pública",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "PISTA",
+    "pergunta": "Parte da via destinada à circulação de veículos, composta por uma ou mais faixas de rolamento",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "SARJETA",
+    "pergunta": "Canaleta lateral junto ao meio-fio destinada ao escoamento das águas pluviais",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "MEIOFIO",
+    "pergunta": "Borda elevada que separa a calçada ou o canteiro da pista de rolamento",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "LOMBADA",
+    "pergunta": "Elevação construída para reduzir a velocidade",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "SONORIZADOR",
+    "pergunta": "Série de ondulações no pavimento que alerta o condutor pelo ruído e vibração",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TACHÃO",
+    "pergunta": "Dispositivo refletivo fixado no pavimento para delimitar faixas ou reduzir velocidade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TACHINHA",
+    "pergunta": "Pequeno elemento refletivo fixado no asfalto para melhorar a visibilidade noturna",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BALIZADOR",
+    "pergunta": "Dispositivo refletivo instalado às margens da via para orientar o traçado",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CONE",
+    "pergunta": "Dispositivo móvel usado para canalizar o trânsito",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CAVALETE",
+    "pergunta": "Estrutura móvel ou fixa usada para sinalizar interdições, obras ou desvios na via",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "BARREIRA",
+    "pergunta": "Obstáculo físico fixo ou móvel usado para bloquear ou proteger trechos da via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DEFENSA",
+    "pergunta": "Barreira de proteção instalada junto à pista",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "QUILÔMETRO",
+    "pergunta": "Unidade de medida usada para indicar distâncias e marcos nas rodovias",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ACESSO",
+    "pergunta": "Trecho viário que permite a entrada ou saída de veículos em uma via principal",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALÇA",
+    "pergunta": "Ramo viário curvo que interliga vias em viadutos, trevos ou retornos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DESVIO",
+    "pergunta": "Rota alternativa ou mudança temporária de trajeto adotada quando a via principal está bloqueada ou em obra",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "PARE",
+    "pergunta": "Sinal de regulamentação que obriga a parada total do veículo antes de avançar",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PREFERÊNCIA",
+    "pergunta": "Direito de passagem prioritária estabelecido pela sinalização ou legislação",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ADVERTÊNCIA",
+    "pergunta": "Categoria de placas amarelas que alertam sobre condições perigosas na via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REGULAMENTAÇÃO",
+    "pergunta": "Categoria de placas que impõem obrigações, proibições ou restrições no trânsito",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "INDICAÇÃO",
+    "pergunta": "Categoria de placas que orientam destinos, distâncias e serviços aos usuários",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SINALIZAÇÃO",
+    "pergunta": "Conjunto de sinais visuais, sonoros e gestuais que ordenam o trânsito",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRAVESSIA",
+    "pergunta": "Ato ou local de passar de um lado ao outro da via, comum a pedestres, ciclistas e veículos",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "PAVIMENTO",
+    "pergunta": "Camada estrutural construída sobre o solo para suportar o tráfego de veículos",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ASFALTO",
+    "pergunta": "Revestimento betuminoso escuro aplicado sobre a via para formar uma superfície de rolamento",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CONCRETO",
+    "pergunta": "Material rígido de construção usado em pavimentos, barreiras e obras de arte",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BUEIRO",
+    "pergunta": "Conduto subterrâneo ou sob a via que capta e conduz a água da chuva para fora da pista",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "DRENAGEM",
+    "pergunta": "Conjunto de dispositivos e obras responsáveis por captar e escoar a água da chuva da via",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ACLIVE",
+    "pergunta": "Trecho de via em subida, no qual o veículo vence um desnível ascendente",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "DECLIVE",
+    "pergunta": "Trecho de via em descida, no qual a gravidade influencia a velocidade e a frenagem",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "CURVA",
+    "pergunta": "Trecho em que o traçado da via muda de direção, exigindo atenção à velocidade e à aderência",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "PASSAGEM",
+    "pergunta": "Ato de transitar por um trecho ou cruzamento obedecendo às regras de prioridade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FAIXAMENTO",
+    "pergunta": "Divisão da pista de rolamento em faixas demarcadas para organizar o fluxo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ZEBRADO",
+    "pergunta": "Pintura diagonal no pavimento que delimita áreas proibidas à circulação",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RETENÇÃO",
+    "pergunta": "Medida administrativa de imobilização do veículo para sanar irregularidade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PAREDE",
+    "pergunta": "Estrutura lateral de túneis, viadutos ou edificações próxima à margem da via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PILAR",
+    "pergunta": "Elemento estrutural vertical que sustenta viadutos, pontes ou passarelas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "POSTE",
+    "pergunta": "Coluna instalada na calçada para sustentar iluminação pública ou sinalização",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LUMINÁRIA",
+    "pergunta": "Equipamento de iluminação instalado em postes para clarear a via pública",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REFLETOR",
+    "pergunta": "Dispositivo óptico que devolve a luz dos faróis para aumentar a visibilidade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RADAR",
+    "pergunta": "Equipamento usado para fiscalizar a velocidade dos veículos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ETILÔMETRO",
+    "pergunta": "Instrumento que mede álcool no ar expirado",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TACÓGRAFO",
+    "pergunta": "Equipamento que registra velocidade e tempo de operação",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VELOCÍMETRO",
+    "pergunta": "Instrumento que indica a velocidade do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ODÔMETRO",
+    "pergunta": "Instrumento que registra a distância percorrida",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "GPS",
+    "pergunta": "Sistema por satélite usado para determinar localização",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "NAVEGADOR",
+    "pergunta": "Aparelho ou aplicativo que traça rotas e fornece orientações de trajeto",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MAPA",
+    "pergunta": "Representação gráfica das vias, rotas e localidades para orientação no deslocamento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CÂMERA",
+    "pergunta": "Dispositivo óptico usado para auxiliar manobras de ré ou monitorar o tráfego",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SENSOR",
+    "pergunta": "Componente eletrônico que detecta proximidade, temperatura, rotação ou pressão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALARME",
+    "pergunta": "Sistema sonoro e luminoso que alerta contra tentativas de furto do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "IMOBILIZADOR",
+    "pergunta": "Sistema eletrônico antifurto que bloqueia a partida sem a chave codificada",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RASTREADOR",
+    "pergunta": "Equipamento que informa a localização geográfica do veículo em tempo real",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TELEMETRIA",
+    "pergunta": "Tecnologia de transmissão remota de dados sobre desempenho e uso do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PAINEL",
+    "pergunta": "Conjunto frontal interno onde ficam os instrumentos de controle e alerta",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MOSTRADOR",
+    "pergunta": "Visor analógico ou digital que exibe informações ao condutor no painel",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MARCADOR",
+    "pergunta": "Indicador no painel que informa níveis como combustível ou temperatura",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ACELERADOR",
+    "pergunta": "Pedal ou manopla que controla a entrada de ar e combustível para aumentar a potência",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TURBINA",
+    "pergunta": "Componente acionado pelos gases de escape que aumenta a pressão de ar no motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "INTERCOOLER",
+    "pergunta": "Trocador de calor que resfria o ar comprimido pelo turbo antes da admissão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COMPRESSOR",
+    "pergunta": "Equipamento mecânico que pressuriza ar para admissão, freios ou climatização",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CATALISADOR",
+    "pergunta": "Componente do escapamento que converte gases tóxicos em substâncias menos poluentes",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SONDA",
+    "pergunta": "Sensor de oxigênio no escapamento que auxilia no controle da mistura ar-combustível",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TERMOSTATO",
+    "pergunta": "Válvula que regula a passagem do líquido de arrefecimento conforme a temperatura",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TERMÔMETRO",
+    "pergunta": "Instrumento que mede a temperatura de funcionamento do motor ou do ambiente",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MANÔMETRO",
+    "pergunta": "Instrumento utilizado para medir a pressão de pneus, óleo ou sistemas pneumáticos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CALIBRADOR",
+    "pergunta": "Equipamento usado para medir e ajustar a pressão de ar dos pneus",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VULCANIZAÇÃO",
+    "pergunta": "Processo térmico de reparo que restaura a borracha de pneus danificados",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALINHAMENTO",
+    "pergunta": "Ajuste dos ângulos das rodas para garantir estabilidade e evitar desgaste irregular",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BALANCEAMENTO",
+    "pergunta": "Equilíbrio da distribuição de peso no conjunto pneu e roda para evitar vibrações",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CALIBRAGEM",
+    "pergunta": "Verificação e ajuste periódico da pressão interna dos pneus conforme o manual",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "GEOMETRIA",
+    "pergunta": "Conjunto de medidas angulares da suspensão e direção, como câmber e cáster",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BANDA",
+    "pergunta": "Superfície externa do pneu que entra em contato direto com o solo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SULCO",
+    "pergunta": "Canaleta esculpida na banda de rodagem do pneu para escoar água e manter aderência",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FLANCO",
+    "pergunta": "Parede lateral do pneu que absorve impactos e exibe especificações técnicas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TALÃO",
+    "pergunta": "Borda interna reforçada do pneu que garante sua fixação firme ao aro da roda",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PROTETOR",
+    "pergunta": "Cinta de borracha colocada entre a câmara de ar e o aro em rodas com câmara",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PARAFUSO",
+    "pergunta": "Peça metálica roscada usada para fixar rodas e componentes mecânicos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PORCA",
+    "pergunta": "Elemento metálico com rosca interna que trava parafusos ou prisioneiros de roda",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ARRUELA",
+    "pergunta": "Disco metálico perfurado que distribui a pressão de aperto entre porca e peça",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALICATE",
+    "pergunta": "Ferramenta manual articulada utilizada para segurar, dobrar ou cortar fios e peças",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SOQUETE",
+    "pergunta": "Peça cilíndrica acoplada a chaves para apertar ou soltar parafusos e porcas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CATRACA",
+    "pergunta": "Mecanismo de chave que permite girar parafusos em um sentido sem reposicionar",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SCANNER",
+    "pergunta": "Equipamento eletrônico conectado ao veículo para ler falhas da injeção e sensores",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MULTÍMETRO",
+    "pergunta": "Instrumento usado para medir tensão, corrente e resistência elétrica no veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ÓLEO",
+    "pergunta": "Fluido que lubrifica partes móveis do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LUBRIFICANTE",
+    "pergunta": "Substância aplicada entre peças móveis para reduzir o atrito e o desgaste",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ARREFECIMENTO",
+    "pergunta": "Sistema responsável por manter a temperatura ideal de operação do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ADITIVO",
+    "pergunta": "Produto químico adicionado ao combustível ou radiador para melhorar o desempenho",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COMBUSTÍVEL",
+    "pergunta": "Substância que fornece energia ao motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "GASOLINA",
+    "pergunta": "Combustível líquido usado em motores de ignição por centelha",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ETANOL",
+    "pergunta": "Combustível produzido a partir de biomassa, como a cana-de-açúcar",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DIESEL",
+    "pergunta": "Combustível usado em motores de ignição por compressão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "GNV",
+    "pergunta": "Gás natural veicular armazenado sob alta pressão como combustível alternativo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BIODIESEL",
+    "pergunta": "Combustível renovável produzido a partir de óleos vegetais ou gorduras animais",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "UREIA",
+    "pergunta": "Composto químico presente na solução usada para reduzir emissões em motores diesel",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ARLA",
+    "pergunta": "Agente redutor líquido utilizado no escapamento de veículos pesados a diesel",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BOCAL",
+    "pergunta": "Abertura por onde se introduz o bico da bomba para abastecer o tanque",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ABASTECIMENTO",
+    "pergunta": "Operação de reabastecer o reservatório de combustível do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "IGNIÇÃO",
+    "pergunta": "Sistema que inicia a queima da mistura ar-combustível ou aciona o circuito elétrico",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COMBUSTÃO",
+    "pergunta": "Queima controlada da mistura ar-combustível dentro dos cilindros do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COMPRESSÃO",
+    "pergunta": "Etapa do ciclo do motor em que o pistão comprime a mistura antes da queima",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ADMISSÃO",
+    "pergunta": "Fase ou sistema responsável pela entrada de ar e combustível nos cilindros",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ESCAPE",
+    "pergunta": "Saída dos gases resultantes da queima do combustível para fora do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COLETOR",
+    "pergunta": "Conjunto de dutos que distribui ar na admissão ou recolhe gases no escape",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CABEÇOTE",
+    "pergunta": "Parte superior do motor onde ficam as válvulas, velas e câmaras de combustão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CÁRTER",
+    "pergunta": "Reservatório inferior do motor onde fica armazenado o óleo lubrificante",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RETENTOR",
+    "pergunta": "Anel de vedação que impede o vazamento de óleo em eixos giratórios",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "JUNTA",
+    "pergunta": "Elemento de vedação colocado entre superfícies metálicas como bloco e cabeçote",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TUCHOS",
+    "pergunta": "Peças que transmitem o movimento do comando para a abertura das válvulas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BALANCIM",
+    "pergunta": "Alavanca articulada que aciona a abertura das válvulas no cabeçote do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COMANDO",
+    "pergunta": "Eixo com ressaltos (cames) que controla o momento de abertura das válvulas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PLATÔ",
+    "pergunta": "Componente da embreagem que pressiona o disco contra o volante do motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SINCRONIZADOR",
+    "pergunta": "Anel interno do câmbio que iguala a rotação das engrenagens antes do engate",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRAMBULADOR",
+    "pergunta": "Mecanismo que transmite os movimentos da alavanca de câmbio até a caixa de marchas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SELETOR",
+    "pergunta": "Componente interno do câmbio que escolhe o garfo da marcha a ser engatada",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PLANETÁRIA",
+    "pergunta": "Engrenagem do diferencial ligada diretamente ao semieixo de cada roda motriz",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SATÉLITE",
+    "pergunta": "Engrenagem interna do diferencial que compensa diferenças de giro nas curvas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COROA",
+    "pergunta": "Grande engrenagem dentada do diferencial que recebe movimento do pinhão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PINHÃO",
+    "pergunta": "Pequena engrenagem cônica que transmite força do eixo cardan à coroa do diferencial",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SEMIEIXO",
+    "pergunta": "Eixo que transmite a força motriz do diferencial diretamente para as rodas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "HOMOCINÉTICA",
+    "pergunta": "Junta articulada que transmite torque às rodas mesmo quando esterçadas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COIFA",
+    "pergunta": "Sanfona de borracha que protege juntas homocinéticas e caixas de direção contra poeira",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CUBO",
+    "pergunta": "Peça central giratória onde são fixados o disco de freio e a roda do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PONTEIRA",
+    "pergunta": "Terminal articulado da barra de direção ligado à manga de eixo da roda",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TERMINAL",
+    "pergunta": "Ponto de partida, chegada ou conexão onde passageiros embarcam, desembarcam ou trocam de linha",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "HIDRÁULICO",
+    "pergunta": "Sistema que utiliza fluido pressurizado para multiplicar força em freios ou direção",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PNEUMÁTICO",
+    "pergunta": "Sistema que utiliza ar comprimido para acionar freios ou suspensão de pesados",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ELETRÔNICO",
+    "pergunta": "Sistema controlado por módulos e sensores digitais para gerenciar funções do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "INJEÇÃO",
+    "pergunta": "Sistema eletrônico que dosa e pulveriza o combustível com precisão no motor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DIAGNÓSTICO",
+    "pergunta": "Identificação técnica da causa de falhas mecânicas ou eletrônicas no veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MANUTENÇÃO",
+    "pergunta": "Conjunto de cuidados e serviços destinados a conservar o veículo seguro e funcional",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PREVENTIVA",
+    "pergunta": "Manutenção programada feita antes de ocorrerem falhas ou quebras de peças",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CORRETIVA",
+    "pergunta": "Manutenção realizada para reparar ou substituir componentes já danificados",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REVISÃO",
+    "pergunta": "Inspeção periódica completa dos itens de segurança e funcionamento do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REPARO",
+    "pergunta": "Conserto executado para restabelecer o funcionamento adequado de um componente",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SUBSTITUIÇÃO",
+    "pergunta": "Troca de uma peça desgastada ou defeituosa por outra nova em condições de uso",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REGULAGEM",
+    "pergunta": "Ajuste fino de folgas, altura de faróis ou parâmetros mecânicos do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "APERTO",
+    "pergunta": "Aplicação do torque correto em parafusos e porcas para evitar folgas ou quebras",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VAZAMENTO",
+    "pergunta": "Saída não desejada de líquido ou gás",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "CORROSÃO",
+    "pergunta": "Deterioração gradual de partes metálicas causada por reações químicas e umidade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FERRUGEM",
+    "pergunta": "Oxidação avermelhada que compromete a resistência da lataria e do chassi",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "OXIDAÇÃO",
+    "pergunta": "Reação química com o oxigênio que degrada metais, contatos elétricos e fluidos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LIMPEZA",
+    "pergunta": "Higienização interna e externa que preserva visibilidade, pintura e componentes",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "POLIMENTO",
+    "pergunta": "Procedimento abrasivo leve que restaura o brilho e remove riscos superficiais da pintura",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PINTURA",
+    "pergunta": "Revestimento protetor e estético aplicado sobre a lataria metálica do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FUNILARIA",
+    "pergunta": "Serviço especializado na recuperação de amassados e deformações na lataria",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FRENTISTA",
+    "pergunta": "Trabalhador que abastece veículos e presta atendimento em postos de combustível",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "MECÂNICO",
+    "pergunta": "Profissional que realiza manutenção, diagnóstico e reparo em sistemas mecânicos de veículos",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "ELETRICISTA",
+    "pergunta": "Profissional especializado na instalação, revisão e reparo do sistema elétrico automotivo",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "BORRACHEIRO",
+    "pergunta": "Profissional que executa reparos, trocas e serviços em pneus e rodas",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "LANTERNEIRO",
+    "pergunta": "Profissional que repara amassados, alinha chapas e restaura a carroceria",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FUNILEIRO",
+    "pergunta": "Profissional dedicado ao conserto e modelagem das chapas metálicas do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PINTOR",
+    "pergunta": "Profissional responsável pela preparação e aplicação de tinta automotiva",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MANOBRISTA",
+    "pergunta": "Profissional encarregado de estacionar e movimentar veículos em garagens, pátios ou estabelecimentos",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "INSTRUTOR",
+    "pergunta": "Profissional credenciado que ministra aulas teóricas ou práticas de direção a candidatos",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "EXAMINADOR",
+    "pergunta": "Profissional designado para avaliar candidatos nos exames práticos de direção veicular",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "DESPACHANTE",
+    "pergunta": "Profissional que auxilia na regularização documental e em trâmites de veículos e habilitação",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "ENGENHEIRO",
+    "pergunta": "Profissional que projeta vias, sistemas de tráfego ou componentes automotivos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ARQUITETO",
+    "pergunta": "Profissional que planeja o espaço urbano, acessibilidade e mobilidade viária",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "OPERADOR",
+    "pergunta": "Profissional encarregado de controlar equipamentos, guindastes ou sistemas viários",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VIGIA",
+    "pergunta": "Profissional que zela pela guarda e segurança de pátios, garagens e veículos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RESGATISTA",
+    "pergunta": "Profissional especializado no resgate e extração de vítimas em acidentes graves",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FISCAL",
+    "pergunta": "Agente encarregado de verificar o cumprimento das normas de transporte e trânsito",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SUPERVISOR",
+    "pergunta": "Profissional que coordena equipes operacionais de transporte, tráfego ou frota",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MAQUINISTA",
+    "pergunta": "Profissional habilitado para conduzir trens, locomotivas ou composições metroviárias",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FERROVIÁRIO",
+    "pergunta": "Trabalhador que atua na operação, manutenção ou controle do transporte sobre trilhos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PILOTO",
+    "pergunta": "Condutor especializado em veículos de competição ou aeronaves de apoio viário",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CICLISTA",
+    "pergunta": "Pessoa que conduz uma bicicleta pela via pública",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "PEDESTRE",
+    "pergunta": "Pessoa que se desloca a pé pela via ou utiliza cadeira de rodas sem motor",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "PASSAGEIRO",
+    "pergunta": "Pessoa transportada em um veículo sem exercer a função de condutor",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "MOTORISTA",
+    "pergunta": "Condutor habilitado que dirige veículo automotor na via",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "MOTOCICLISTA",
+    "pergunta": "Condutor de motocicleta, motoneta ou ciclomotor",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "CAMINHONEIRO",
+    "pergunta": "Motorista profissional dedicado à condução de caminhões e veículos de transporte de carga",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "TAXISTA",
+    "pergunta": "Condutor habilitado que presta serviço de transporte individual de passageiros em táxi",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "ENTREGADOR",
+    "pergunta": "Trabalhador responsável por levar encomendas, mercadorias ou refeições até o destino",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "MOTOBOY",
+    "pergunta": "Profissional que realiza entregas rápidas e coleta de encomendas com motocicleta",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CARROCEIRO",
+    "pergunta": "Condutor responsável por guiar veículo de tração animal em vias permitidas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRATORISTA",
+    "pergunta": "Operador capacitado para conduzir tratores e máquinas agrícolas ou rodoviárias",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CAVALEIRO",
+    "pergunta": "Pessoa que conduz animal montado devendo seguir regras de circulação na via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AGENTE",
+    "pergunta": "Autoridade ou servidor designado para fiscalizar, orientar ou operar o trânsito",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "GUARDA",
+    "pergunta": "Integrante de corporação municipal ou de segurança que atua na proteção e apoio viário",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "POLICIAL",
+    "pergunta": "Integrante de força policial que exerce policiamento ostensivo e fiscalização nas vias",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "BOMBEIRO",
+    "pergunta": "Profissional que atua em incêndios e salvamentos",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "SOCORRISTA",
+    "pergunta": "Pessoa treinada para prestar primeiros socorros",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "PARAMÉDICO",
+    "pergunta": "Profissional de saúde treinado para atendimento pré-hospitalar e suporte de emergência",
+    "categoria": "Profissionais e usuários"
+  },
+  {
+    "palavra": "SAMU",
+    "pergunta": "Serviço móvel de atendimento de urgência",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "RODOVIÁRIA",
+    "pergunta": "Terminal destinado a viagens rodoviárias de passageiros",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "GARAGEM",
+    "pergunta": "Local coberto ou fechado destinado à guarda e ao estacionamento de veículos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "OFICINA",
+    "pergunta": "Estabelecimento onde veículos recebem manutenção",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "POSTO",
+    "pergunta": "Estabelecimento voltado ao abastecimento de combustível e a serviços básicos para veículos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "PEDÁGIO",
+    "pergunta": "Cobrança pelo uso de determinada rodovia",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "BALANÇA",
+    "pergunta": "Equipamento utilizado para pesar veículos de carga e fiscalizar limites de peso por eixo ou total",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "BORRACHARIA",
+    "pergunta": "Estabelecimento especializado em conserto, montagem, remendo e manutenção de pneus e câmaras",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "ESTACIONAMENTO",
+    "pergunta": "Local destinado a deixar veículos estacionados",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "PÁTIO",
+    "pergunta": "Área ampla, geralmente descoberta, usada para guarda, circulação, vistoria ou retenção de veículos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "GUINCHO",
+    "pergunta": "Veículo ou equipamento usado para remover ou rebocar automóveis",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "REBOCADOR",
+    "pergunta": "Veículo trator dotado de quinta-roda projetado para tracionar semirreboques",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LAVAGEM",
+    "pergunta": "Serviço de limpeza externa e inferior do veículo para remover lama, sal e detritos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LOCADORA",
+    "pergunta": "Empresa especializada no aluguel temporário de veículos automotores",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "APLICATIVO",
+    "pergunta": "Programa ou plataforma digital usada para solicitar viagens, consultar rotas ou gerenciar serviços de transporte",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "TÁXI",
+    "pergunta": "Serviço de transporte individual remunerado",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "METRÔ",
+    "pergunta": "Sistema urbano de transporte sobre trilhos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "TREM",
+    "pergunta": "Veículo ferroviário que circula sobre trilhos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "BARCA",
+    "pergunta": "Embarcação utilizada no transporte aquaviário de passageiros ou veículos entre margens e localidades",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "BICICLETÁRIO",
+    "pergunta": "Espaço ou estrutura destinado ao estacionamento organizado e seguro de bicicletas",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "PARQUÍMETRO",
+    "pergunta": "Equipamento instalado na via pública para controlar e cobrar o tempo de estacionamento rotativo",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "BILHETE",
+    "pergunta": "Comprovante, cartão ou título que dá direito ao uso de um serviço de transporte coletivo",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "TARIFA",
+    "pergunta": "Valor cobrado pelo serviço de transporte",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "LINHA",
+    "pergunta": "Serviço regular de transporte coletivo com itinerário e horários definidos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ITINERÁRIO",
+    "pergunta": "Caminho percorrido por uma linha ou viagem",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "ROTA",
+    "pergunta": "Trajeto planejado ou definido para ligar uma origem a um destino",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "DESTINO",
+    "pergunta": "Ponto final planejado para o encerramento de uma viagem ou rota de transporte",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ORIGEM",
+    "pergunta": "Local inicial de partida de um deslocamento, viagem ou transporte de carga",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRANSFERÊNCIA",
+    "pergunta": "Mudança de propriedade do veículo ou troca entre linhas no transporte público",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "INTEGRAÇÃO",
+    "pergunta": "Conexão tarifária ou física entre diferentes modos ou linhas de transporte",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FRETAMENTO",
+    "pergunta": "Modalidade de transporte contratada especificamente para um grupo de passageiros ou serviço determinado",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "CARGA",
+    "pergunta": "Mercadoria transportada por veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DESCARGA",
+    "pergunta": "Retirada de mercadorias de um veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ENTREGA",
+    "pergunta": "Ato de conduzir e destinar mercadorias ou encomendas ao recebedor final",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LOGÍSTICA",
+    "pergunta": "Organização e gestão do fluxo de transporte, armazenagem e distribuição de cargas ou recursos",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "PLATAFORMA",
+    "pergunta": "Estrutura elevada ou área de embarque e desembarque junto a trens, ônibus ou terminais",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "EMBARQUE",
+    "pergunta": "Ato de entrar em um meio de transporte",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "DESEMBARQUE",
+    "pergunta": "Ato de sair de um meio de transporte",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "TRANSBORDO",
+    "pergunta": "Troca de veículo, embarcação ou linha durante o deslocamento para completar uma viagem",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "FROTA",
+    "pergunta": "Conjunto de veículos de uma empresa ou serviço",
+    "categoria": "Transporte e serviços"
+  },
+  {
+    "palavra": "FREQUÊNCIA",
+    "pergunta": "Intervalo regular de passagem dos veículos em uma linha de transporte coletivo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LOTAÇÃO",
+    "pergunta": "Capacidade máxima de passageiros ou carga permitida para um veículo circular",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CAPACIDADE",
+    "pergunta": "Limite máximo técnico e legal de peso ou ocupantes suportado pelo veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "OCUPAÇÃO",
+    "pergunta": "Quantidade de assentos ou espaço efetivamente utilizado no veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PERCURSO",
+    "pergunta": "Distância ou caminho efetivamente percorrido durante um deslocamento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VIAGEM",
+    "pergunta": "Deslocamento realizado entre uma origem e um destino por meio de transporte",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CARONA",
+    "pergunta": "Transporte gratuito de passageiro oferecido por um condutor em seu trajeto",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FRETE",
+    "pergunta": "Valor cobrado ou serviço prestado para transportar mercadorias entre locais",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRANSPORTADORA",
+    "pergunta": "Empresa dedicada à logística e ao transporte rodoviário de cargas ou pessoas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EXPEDIDOR",
+    "pergunta": "Pessoa ou empresa que despacha a mercadoria para ser transportada",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DESTINATÁRIO",
+    "pergunta": "Pessoa ou empresa indicada para receber a carga no destino final",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REMETENTE",
+    "pergunta": "Quem envia uma carga ou encomenda por meio de serviço de transporte",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ROMANEIO",
+    "pergunta": "Relação detalhada dos volumes e mercadorias embarcadas em um veículo de carga",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MANIFESTO",
+    "pergunta": "Documento fiscal e operacional que consolida as cargas transportadas na viagem",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TARA",
+    "pergunta": "Peso próprio do veículo em ordem de marcha, sem carga e sem passageiros",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PESO",
+    "pergunta": "Massa total do veículo ou da carga medida em quilogramas ou toneladas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DIMENSÃO",
+    "pergunta": "Medida externa de altura, largura ou comprimento regulamentada para veículos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALTURA",
+    "pergunta": "Medida vertical máxima permitida para o veículo carregado passar sob viadutos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LARGURA",
+    "pergunta": "Medida transversal máxima regulamentada para a circulação segura nas faixas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COMPRIMENTO",
+    "pergunta": "Extensão longitudinal máxima permitida para veículos simples ou combinados",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EXCESSO",
+    "pergunta": "Ultrapassagem dos limites legais de velocidade, peso ou dimensões do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TOLERÂNCIA",
+    "pergunta": "Margem técnica admitida na medição de velocidade ou pesagem nas rodovias",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ESCOLTA",
+    "pergunta": "Acompanhamento especializado para garantir segurança no transporte de cargas especiais",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BATEDOR",
+    "pergunta": "Veículo de apoio sinalizado que abre caminho e alerta o tráfego para cargas indivisíveis",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AUTORIZAÇÃO",
+    "pergunta": "Permissão formal emitida pelo órgão de trânsito para circulação ou serviço especial",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AET",
+    "pergunta": "Autorização Especial de Trânsito exigida para veículos com dimensões ou peso excedentes",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TRAÇÃO",
+    "pergunta": "Força motriz aplicada às rodas ou esforço exercido para puxar reboques",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RODAGEM",
+    "pergunta": "Conjunto de pneus e eixos em contato com o solo ou circulação do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PESAGEM",
+    "pergunta": "Fiscalização realizada em balanças rodoviárias para verificar o peso por eixo e total",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CATEGORIA",
+    "pergunta": "Classificação da habilitação que define quais tipos de veículos o condutor está autorizado a dirigir",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "CNH",
+    "pergunta": "Documento que habilita uma pessoa a conduzir veículos",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "PPD",
+    "pergunta": "Permissão para Dirigir, documento provisório concedido ao condutor recém-habilitado por um ano",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "CRLV",
+    "pergunta": "Documento que comprova o licenciamento anual do veículo",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "RENAVAM",
+    "pergunta": "Registro nacional que identifica o veículo",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "DETRAN",
+    "pergunta": "Órgão executivo estadual de trânsito",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "CONTRAN",
+    "pergunta": "Conselho responsável por normas nacionais de trânsito",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "SENATRAN",
+    "pergunta": "Órgão máximo executivo de trânsito da União",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "DENATRAN",
+    "pergunta": "Antiga denominação do órgão executivo máximo de trânsito da União, sucedido pela Senatran",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "PRF",
+    "pergunta": "Polícia que fiscaliza rodovias federais",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "DER",
+    "pergunta": "Departamento de Estradas de Rodagem, órgão estadual responsável por rodovias estaduais",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "CTB",
+    "pergunta": "Lei que reúne as normas gerais de trânsito brasileiro",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "MULTA",
+    "pergunta": "Penalidade pecuniária aplicada por infração",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "INFRAÇÃO",
+    "pergunta": "Descumprimento de uma norma de trânsito",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "PENALIDADE",
+    "pergunta": "Sanção prevista em lei aplicada ao infrator, como multa, suspensão ou cassação do direito de dirigir",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "CASSAÇÃO",
+    "pergunta": "Penalidade que anula o documento de habilitação após infrações graves ou reincidência específica",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "RECURSO",
+    "pergunta": "Contestação formal de uma autuação ou penalidade",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "AUTUAÇÃO",
+    "pergunta": "Registro formal de uma suposta infração de trânsito lavrado pela autoridade ou agente competente",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "NOTIFICAÇÃO",
+    "pergunta": "Comunicação oficial enviada ao proprietário ou condutor informando autuação ou penalidade",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "LICENCIAMENTO",
+    "pergunta": "Procedimento anual para regularizar a circulação do veículo",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "EMPLACAMENTO",
+    "pergunta": "Procedimento de identificação do veículo com placas regulamentares vinculadas ao seu registro",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "REGISTRO",
+    "pergunta": "Cadastro oficial do veículo junto ao órgão executivo de trânsito do estado",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PROPRIETÁRIO",
+    "pergunta": "Pessoa física ou jurídica legalmente titular do domínio de um veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CONDUTOR",
+    "pergunta": "Pessoa que dirige ou está no controle efetivo de um veículo na via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "HABILITAÇÃO",
+    "pergunta": "Processo que concede autorização para dirigir",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "RECICLAGEM",
+    "pergunta": "Curso obrigatório de reeducação exigido ao condutor com direito de dirigir suspenso",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PONTUAÇÃO",
+    "pergunta": "Soma de pontos atribuídos ao prontuário do condutor conforme a gravidade das infrações cometidas",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "GRAVÍSSIMA",
+    "pergunta": "Natureza mais severa de infração de trânsito, que gera 7 pontos na CNH",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "GRAVE",
+    "pergunta": "Natureza de infração de trânsito que resulta no acréscimo de 5 pontos na CNH",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MÉDIA",
+    "pergunta": "Natureza de infração de trânsito que resulta no acréscimo de 4 pontos na CNH",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LEVE",
+    "pergunta": "Natureza de infração de menor potencial ofensivo, que soma 3 pontos na CNH",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DOCUMENTO",
+    "pergunta": "Comprovante oficial exigido para validar a habilitação do condutor ou a regularidade do veículo",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "VISTORIA",
+    "pergunta": "Inspeção técnica ou documental para verificar condições de segurança, identificação ou regularidade do veículo",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "SEGURO",
+    "pergunta": "Contrato de proteção financeira que cobre danos ou responsabilidades previstas em caso de sinistro",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "IPVA",
+    "pergunta": "Imposto estadual sobre a propriedade de veículos automotores",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "TRIBUTO",
+    "pergunta": "Encargo financeiro obrigatório incidente sobre a propriedade ou uso de veículos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "IDENTIDADE",
+    "pergunta": "Documento oficial de identificação pessoal exigido junto à habilitação quando aplicável",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PRONTUÁRIO",
+    "pergunta": "Histórico individual do condutor contendo infrações, pontos e cursos realizados",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PERMISSÃO",
+    "pergunta": "Autorização provisória concedida por um ano ao condutor recém-aprovado nos exames",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EXAME",
+    "pergunta": "Avaliação médica, psicológica, teórica ou prática exigida no processo de habilitação",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PROVA",
+    "pergunta": "Teste oficial aplicado pelo Detran para verificar conhecimentos ou prática de direção",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "APROVAÇÃO",
+    "pergunta": "Resultado positivo obtido pelo candidato nas etapas de avaliação para a CNH",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REPROVAÇÃO",
+    "pergunta": "Insucesso em exame teórico ou prático que exige nova marcação após prazo legal",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AUTOESCOLA",
+    "pergunta": "Centro de Formação de Condutores credenciado para ministrar aulas teóricas e práticas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SIMULADOR",
+    "pergunta": "Equipamento eletrônico que reproduz situações de trânsito para treinamento de alunos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AULA",
+    "pergunta": "Sessão de instrução teórica ou prática ministrada por instrutor credenciado",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PRAZO",
+    "pergunta": "Período legal estabelecido para renovar exames, recorrer de multas ou transferir veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DEFESA",
+    "pergunta": "Manifestação prévia apresentada pelo condutor ou proprietário antes da penalidade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FISCALIZAÇÃO",
+    "pergunta": "Ato de verificar o cumprimento das normas de trânsito pelos agentes competentes",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BLITZ",
+    "pergunta": "Operação policial ou de trânsito montada em ponto estratégico para fiscalizar veículos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ABORDAGEM",
+    "pergunta": "Interceptação de veículo por agente ou policial para verificação documental e técnica",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TESTE",
+    "pergunta": "Procedimento de verificação, como o sopro no etilômetro durante a fiscalização",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RECUSA",
+    "pergunta": "Ato de negar-se a realizar teste de alcoolemia, sujeito a penalidade gravíssima",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALCOOLEMIA",
+    "pergunta": "Concentração de álcool presente no organismo ou no ar alveolar do condutor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EMBRIAGUEZ",
+    "pergunta": "Estado de alteração psicomotora causado por álcool ou substância psicoativa ao dirigir",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SUBSTÂNCIA",
+    "pergunta": "Composto químico ou psicoativo capaz de alterar reflexos e percepção na direção",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MEDICAMENTO",
+    "pergunta": "Fármaco que pode causar sonolência ou reduzir a atenção se usado antes de dirigir",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SONO",
+    "pergunta": "Necessidade fisiológica de repouso que compromete gravemente os reflexos ao volante",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FADIGA",
+    "pergunta": "Cansaço que reduz a capacidade de conduzir",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "ESTRESSE",
+    "pergunta": "Tensão emocional que aumenta a impulsividade e reduz a tolerância no trânsito",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "IRRITAÇÃO",
+    "pergunta": "Estado de impaciência que favorece condutas agressivas e decisões arriscadas na via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DISTRAÇÃO",
+    "pergunta": "Desvio da atenção do condutor da via para estímulos internos ou externos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CELULAR",
+    "pergunta": "Aparelho eletrônico cujo manuseio ao volante constitui infração gravíssima",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MULTITAREFA",
+    "pergunta": "Tentativa de realizar atividades simultâneas dirigindo, reduzindo o tempo de reação",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PERCEPÇÃO",
+    "pergunta": "Capacidade de captar e interpretar rapidamente estímulos visuais e sonoros na via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ANTECIPAÇÃO",
+    "pergunta": "Habilidade defensiva de prever riscos potenciais antes que se tornem emergências",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "REFLEXO",
+    "pergunta": "Resposta motora rápida e involuntária diante de um perigo súbito no trânsito",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "COORDENAÇÃO",
+    "pergunta": "Sincronia precisa entre visão, mãos e pés para operar os comandos do veículo",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EQUILÍBRIO",
+    "pergunta": "Estabilidade física essencial sobretudo na condução de veículos de duas rodas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "POSTURA",
+    "pergunta": "Posicionamento correto do corpo no banco para alcançar comandos e evitar fadiga",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ERGONOMIA",
+    "pergunta": "Adaptação dos bancos, espelhos e comandos às características físicas do condutor",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VISIBILIDADE",
+    "pergunta": "Condição que permite enxergar a via e os demais usuários",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "OFUSCAMENTO",
+    "pergunta": "Cegueira temporária causada por luz solar intensa ou farol alto em sentido contrário",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "NEBLINA",
+    "pergunta": "Fenômeno que reduz a visibilidade na via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "GAROA",
+    "pergunta": "Chuva fina e contínua que deixa o pavimento escorregadio pela mistura com óleo e poeira",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "TEMPESTADE",
+    "pergunta": "Chuva intensa acompanhada de ventos fortes que exige redução imediata de velocidade",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ENXURRADA",
+    "pergunta": "Correnteza forte de água na pista capaz de arrastar veículos e encobrir buracos",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ALAGAMENTO",
+    "pergunta": "Acúmulo de água que cobre parte da via",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "INUNDAÇÃO",
+    "pergunta": "Transbordamento de rios ou canais que torna trechos viários intransitáveis",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DESLIZAMENTO",
+    "pergunta": "Queda de terra ou pedras sobre a pista provocada por chuvas em encostas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BARRO",
+    "pergunta": "Lama acumulada sobre o pavimento que reduz drasticamente o atrito dos pneus",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AREIA",
+    "pergunta": "Partículas soltas sobre a pista que aumentam a distância de frenagem e causam derrapagem",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "OLEOSIDADE",
+    "pergunta": "Película escorregadia formada por vazamento de óleo que compromete a aderência",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "BURACO",
+    "pergunta": "Abertura ou depressão no pavimento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "RACHADURA",
+    "pergunta": "Fissura no pavimento que pode evoluir para buracos e danificar pneus ou suspensão",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "OBSTÁCULO",
+    "pergunta": "Objeto que dificulta ou impede a passagem",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ANIMAL",
+    "pergunta": "Ser vivo solto na pista que representa risco grave de colisão ou atropelamento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "FAUNA",
+    "pergunta": "Conjunto de animais silvestres cuja travessia exige atenção em rodovias próximas a matas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ADERÊNCIA",
+    "pergunta": "Capacidade do pneu de manter contato e atrito com o pavimento",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "AQUAPLANAGEM",
+    "pergunta": "Perda de contato dos pneus com o pavimento por camada de água",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "DERRAPAGEM",
+    "pergunta": "Perda de aderência que provoca deslizamento dos pneus",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "COLISÃO",
+    "pergunta": "Impacto entre veículos ou entre veículo e obstáculo",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "CAPOTAMENTO",
+    "pergunta": "Acidente em que o veículo gira e fica tombado ou invertido",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "ATROPELAMENTO",
+    "pergunta": "Acidente envolvendo veículo e pedestre ou animal",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "TOMBAMENTO",
+    "pergunta": "Acidente em que o veículo fica apoiado sobre sua lateral",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "ENGAVETAMENTO",
+    "pergunta": "Colisão sucessiva envolvendo três ou mais veículos que trafegam no mesmo sentido",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CHOQUE",
+    "pergunta": "Impacto de um veículo em movimento contra um obstáculo fixo, como poste ou muro",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ABALROAMENTO",
+    "pergunta": "Colisão lateral entre dois veículos que se deslocam no mesmo sentido ou transversalmente",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "SINISTRO",
+    "pergunta": "Ocorrência no trânsito que resulta em danos materiais, feridos ou vítimas fatais",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ACIDENTE",
+    "pergunta": "Evento não intencional na via que provoca danos ao veículo, à carga ou às pessoas",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "VÍTIMA",
+    "pergunta": "Pessoa atingida por acidente ou ocorrência",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "FERIMENTO",
+    "pergunta": "Lesão corporal sofrida por ocupante ou pedestre em decorrência de sinistro viário",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "HEMORRAGIA",
+    "pergunta": "Perda de sangue por rompimento de vasos",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "FRATURA",
+    "pergunta": "Ruptura parcial ou total de um osso",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "CONTUSÃO",
+    "pergunta": "Lesão fechada provocada por impacto ou pancada, sem rompimento da pele",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "QUEIMADURA",
+    "pergunta": "Lesão nos tecidos causada por calor, fogo, substância química, eletricidade ou atrito",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "IMOBILIZAÇÃO",
+    "pergunta": "Procedimento de primeiros socorros que mantém um membro ou segmento corporal firme para evitar agravamento",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "MACA",
+    "pergunta": "Equipamento usado para transportar pessoa ferida",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "COLAR",
+    "pergunta": "Dispositivo usado para estabilizar a região cervical",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "PRANCHA",
+    "pergunta": "Equipamento rígido usado na remoção de vítimas",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "CURATIVO",
+    "pergunta": "Cobertura aplicada sobre um ferimento",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "INCÊNDIO",
+    "pergunta": "Fogo que se propaga sem controle",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "EXPLOSÃO",
+    "pergunta": "Liberação súbita de energia com expansão de gases",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "COMBATE",
+    "pergunta": "Ação inicial de controle de princípio de incêndio utilizando o extintor adequado",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MÃO",
+    "pergunta": "Tipo de freio acionado manualmente pelo condutor para manter o veículo imobilizado: freio de ...",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "MOTOR",
+    "pergunta": "Freio que aproveita a retenção do propulsor em marcha reduzida para segurar o veículo: freio ...",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "EMERGÊNCIA",
+    "pergunta": "Sistema auxiliar independente usado quando o freio principal falha: freio de ...",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "ESTACIONAMENTO",
+    "pergunta": "Mecanismo que mantém o carro parado em subidas ou descidas: freio de ...",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CORREIA",
+    "pergunta": "Componente que sincroniza o virabrequim ao comando de válvulas: ... dentada",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "CAIXA",
+    "pergunta": "Conjunto de engrenagens que altera a relação de marchas: ... de câmbio",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "LIQUIDO",
+    "pergunta": "Fluido usado para transmitir pressão no sistema de frenagem: ... de freio",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "ARREFECIMENTO",
+    "pergunta": "Sistema responsável por controlar a temperatura do motor: sistema de ...",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "DIREÇÃO",
+    "pergunta": "Sistema que reduz o esforço do condutor ao esterçar o volante: ... hidráulica",
+    "categoria": "Mecânica e equipamentos"
+  },
+  {
+    "palavra": "PONTO",
+    "pergunta": "Posição do câmbio em que o motor não transmite força às rodas: ... morto",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "CONTRAMÃO",
+    "pergunta": "Deslocamento em sentido oposto ao regulamentado na via: na ... de direção",
+    "categoria": "Circulação"
+  },
+  {
+    "palavra": "SEGURANÇA",
+    "pergunta": "Espaço mínimo prudente mantido em relação ao veículo da frente: distância de ...",
+    "categoria": "Segurança"
+  },
+  {
+    "palavra": "PEDESTRES",
+    "pergunta": "Marca viária pintada para travessia a pé: faixa de ...",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "ROLAMENTO",
+    "pergunta": "Faixa da pista destinada à circulação dos veículos: faixa de ...",
+    "categoria": "Sinalização e vias"
+  },
+  {
+    "palavra": "TRÂNSITO",
+    "pergunta": "Conjunto de leis e normas que regem a circulação viária: código de ...",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "DIRIGIR",
+    "pergunta": "Documento provisório concedido ao condutor no primeiro ano: permissão para ...",
+    "categoria": "Legislação"
+  },
+  {
+    "palavra": "SOCORROS",
+    "pergunta": "Atendimento inicial prestado no local antes da chegada da equipe médica: primeiros ...",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "INCÊNDIO",
+    "pergunta": "Equipamento obrigatório para conter princípios de fogo no veículo: extintor de ...",
+    "categoria": "Emergência"
+  },
+  {
+    "palavra": "COLETIVO",
+    "pergunta": "Modalidade de deslocamento compartilhado em ônibus ou trens: transporte ...",
+    "categoria": "Transporte e serviços"
+  }
+
+]
